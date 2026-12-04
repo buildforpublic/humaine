@@ -69,6 +69,7 @@ export default function RootLayout({
       lang="en"
       className={`${nunito.variable} ${caveat.variable}`}
       data-scroll-behavior="smooth"
+      suppressHydrationWarning
     >
       <body>
         <Nav />

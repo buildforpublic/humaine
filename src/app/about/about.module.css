@@ -1,0 +1,220 @@
+.hero {
+  padding-top: clamp(3rem, 6vw, 5rem);
+  padding-bottom: clamp(2rem, 4vw, 3.5rem);
+}
+
+.kicker {
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--terracotta, #a35c44);
+  margin: 0;
+}
+
+/* Positioning Matrix */
+.matrix {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem;
+}
+
+@media (max-width: 720px) {
+  .matrix {
+    grid-template-columns: 1fr;
+  }
+}
+
+.matrixCell {
+  padding: 1.5rem;
+  background-color: var(--paper-tint, #fbf8f1);
+  border: 1px solid var(--border, rgb(47 53 59 / 0.14));
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.matrixCell h3 {
+  margin: 0;
+  font-size: 1.25rem;
+}
+
+.matrixCell p {
+  margin: 0;
+  line-height: 1.6;
+  color: var(--ink-soft, #4f565c);
+}
+
+.matrixHighlight {
+  background-color: #ffffff;
+  border: 2px solid var(--terracotta, #a35c44);
+}
+
+.quadrantTag {
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--muted, #70767a);
+}
+
+.matrixHighlight .quadrantTag {
+  color: var(--terracotta, #a35c44);
+}
+
+/* Values list */
+.valueList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.valueRow {
+  padding: 1rem 1.25rem;
+  background-color: var(--paper-tint, #fbf8f1);
+  border: 1px solid var(--border, rgb(47 53 59 / 0.14));
+  border-left-width: 5px;
+  border-radius: 8px;
+  font-size: 1.0625rem;
+}
+
+.amber {
+  border-left-color: var(--accent, #e6a532);
+}
+
+.moss {
+  border-left-color: var(--moss, #2d5a27);
+}
+
+.terracotta {
+  border-left-color: var(--terracotta, #a35c44);
+}
+
+.rose {
+  border-left-color: var(--rose, #d4908b);
+}
+
+.overText {
+  color: var(--ink-soft, #4f565c);
+}
+
+/* Logo & Palette */
+.logoSplit {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 2rem;
+  align-items: center;
+}
+
+@media (max-width: 720px) {
+  .logoSplit {
+    grid-template-columns: 1fr;
+  }
+}
+
+.logoBox {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  background-color: var(--paper-tint, #fbf8f1);
+  border: 1px solid var(--border, rgb(47 53 59 / 0.14));
+  border-radius: 12px;
+}
+
+.logoImg {
+  max-width: 160px;
+  height: auto;
+}
+
+.paletteGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1.25rem;
+}
+
+.swatchCard {
+  background-color: var(--paper-tint, #fbf8f1);
+  border: 1px solid var(--border, rgb(47 53 59 / 0.14));
+  border-radius: 10px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.swatch {
+  height: 56px;
+  border-bottom: 1px solid var(--border, rgb(47 53 59 / 0.14));
+}
+
+.swatchPaper {
+  background-color: #f4f1ea;
+}
+
+.swatchInk {
+  background-color: #2f353b;
+}
+
+.swatchAmber {
+  background-color: #e6a532;
+}
+
+.swatchMoss {
+  background-color: #2d5a27;
+}
+
+.swatchTerracotta {
+  background-color: #a35c44;
+}
+
+.swatchRose {
+  background-color: #d4908b;
+}
+
+.swatchBody {
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.swatchHeader {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.swatchHeader h3 {
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+.swatchHeader code {
+  font-size: 0.82rem;
+  color: var(--muted, #70767a);
+}
+
+.swatchRole {
+  margin: 0;
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: var(--ink, #2f353b);
+}
+
+.swatchMeaning {
+  margin: 0;
+  font-size: 0.95rem;
+  line-height: 1.55;
+  color: var(--ink-soft, #4f565c);
+}
+
+.ctaRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}

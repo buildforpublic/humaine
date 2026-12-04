@@ -8,7 +8,8 @@
 
 .inner {
   display: grid;
-  grid-template-columns: 1.6fr 1fr 1fr 1fr;
+
+  grid-template-columns: 1.8fr 1fr 1fr;
   gap: 40px;
   padding-bottom: 48px;
   border-bottom: 1px solid rgb(244 241 234 / 0.16);
@@ -47,10 +48,6 @@
   text-transform: uppercase;
   color: rgb(244 241 234 / 0.64);
   margin-bottom: 4px;
-}
-
-.soon {
-  color: rgb(244 241 234 / 0.52);
 }
 
 .legal {

@@ -23,7 +23,9 @@ export function Footer() {
           <Link href="/#why">Why HumAIne</Link>
           <Link href="/#what">What is HumAIne</Link>
           <Link href="/#founding-members">Founding Members</Link>
+          <Link href="/about">About HumAIne</Link>
           <Link href="/manifesto">The Manifesto</Link>
+          <Link href="/messages">Messages</Link>
           <Link href="/resources">Resource Bank</Link>
         </nav>
 
@@ -35,12 +37,6 @@ export function Footer() {
             </a>
           ))}
         </nav>
-
-        <div className={styles.col}>
-          <span className={styles.colTitle}>Coming soon</span>
-          <span className={styles.soon}>About HumAIne</span>
-          <span className={styles.soon}>Messages</span>
-        </div>
       </div>
 
       <div className={`container ${styles.legal}`}>
