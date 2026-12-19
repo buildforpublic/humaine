@@ -174,10 +174,50 @@ export const FOUNDING_MEMBERS: FoundingMember[] = [
 ];
 
 export const SOCIALS = [
-  { label: "LinkedIn", href: "#" },
-  { label: "Instagram", href: "https://instagram.com/humaine.movement" },
+  { label: "LinkedIn", href: "https://www.linkedin.com/company/humaine-movement/" },
+  { label: "Instagram", href: "https://www.instagram.com/humaine.movement/" },
   { label: "X", href: "https://x.com/humainemovement" },
-  { label: "TikTok", href: "#" },
+];
+
+export type Update = {
+  /** Short date label, e.g. "23 Jun 2026". */
+  date: string;
+  title: string;
+  text: string;
+  link?: { label: string; href: string };
+};
+
+/** "What's been happening" on the homepage, oldest first. */
+export const UPDATES: Update[] = [
+  {
+    date: "23 Jun 2026",
+    title: "The Founding Council signs the manifesto",
+    text: "19 leaders from industry, academia and government put their names to the HumAIne Manifesto at a closed-door kickoff in Kuala Lumpur.",
+  },
+  {
+    date: "3 Jul 2026",
+    title: "HumAIne goes public",
+    text: "The manifesto opened for anyone to sign, with a Resource Bank of readings, talks and research grouped under the four values.",
+    link: { label: "Browse the Resource Bank", href: "/resources" },
+  },
+  {
+    date: "Jul 2026",
+    title: "In The Edge Malaysia",
+    text: "\u201CRegional coalition launches HumAIne Manifesto to champion human-centric AI\u201D, in The Edge\u2019s Bits + Bytes column.",
+    link: { label: "Read the article", href: "https://theedgemalaysia.com/node/810003" },
+  },
+  {
+    date: "Every Wednesday",
+    title: "A weekly question on LinkedIn",
+    text: "One question a week on how we live with AI, one value at a time. Add your answer in the comments.",
+    link: { label: "Follow on LinkedIn", href: "https://www.linkedin.com/company/humaine-movement/" },
+  },
+  {
+    date: "16 Dec 2026",
+    title: "Microforum #1: Purposeful Use of AI",
+    text: "Our first online microforum: small sharing circles of about ten people, no panel and no advice-giving. New forums rotate through the four values.",
+    link: { label: "Get a seat at the next one", href: "#follow" },
+  },
 ];
 
 /** The four core values: left (what we value more) over right. */

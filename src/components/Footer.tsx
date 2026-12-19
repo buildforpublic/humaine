@@ -1,13 +1,7 @@
 import Link from "next/link";
 import { Logo } from "./Logo";
+import { SOCIALS } from "@/content";
 import styles from "./Footer.module.css";
-
-const SOCIALS = [
-  { label: "LinkedIn", href: "#" },
-  { label: "Instagram", href: "https://instagram.com/humaine.movement" },
-  { label: "X", href: "https://x.com/humainemovement" },
-  { label: "TikTok", href: "#" },
-];
 
 export function Footer() {
   return (
@@ -25,6 +19,7 @@ export function Footer() {
           <Link href="/#founding-members">Founding Members</Link>
           <Link href="/manifesto">The Manifesto</Link>
           <Link href="/resources">Resource Bank</Link>
+          <Link href="/manifesto#board">Messages</Link>
         </nav>
 
         <nav className={styles.col} aria-label="Follow">
@@ -39,7 +34,6 @@ export function Footer() {
         <div className={styles.col}>
           <span className={styles.colTitle}>Coming soon</span>
           <span className={styles.soon}>About HumAIne</span>
-          <span className={styles.soon}>Messages</span>
         </div>
       </div>
 

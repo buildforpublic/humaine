@@ -225,7 +225,7 @@ export default async function ManifestoPage() {
       </section>
 
       {/* ------------------------------------------------------- MESSAGE BOARD */}
-      <section className="section band-cream">
+      <section id="board" className="section band-cream">
         <div className="container stack-lg">
           <div className={styles.sectionHeader}>
             <p className={styles.kicker}>The board</p>

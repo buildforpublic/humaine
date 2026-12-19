@@ -7,12 +7,19 @@ import { NewsletterForm } from "@/components/NewsletterForm";
 import { TextReveal } from "@/components/TextReveal";
 import { VideoSection } from "@/components/VideoSection";
 import ParticlesBg from "@/components/ui/particles-bg";
-import { VALUES } from "@/content";
+import { FaInstagram, FaLinkedin, FaXTwitter } from "react-icons/fa6";
+import { SOCIALS, UPDATES, VALUES } from "@/content";
 import { getSignatureCount } from "@/db/queries";
 import styles from "./home.module.css";
 
 // Always render fresh so the live signature count reflects new signatures.
 export const dynamic = "force-dynamic";
+
+const SOCIAL_ICONS: Record<string, React.ReactNode> = {
+  LinkedIn: <FaLinkedin aria-hidden="true" />,
+  Instagram: <FaInstagram aria-hidden="true" />,
+  X: <FaXTwitter aria-hidden="true" />,
+};
 
 export default async function HomePage() {
   const count = await getSignatureCount();
@@ -177,6 +184,37 @@ export default async function HomePage() {
         </div>
       </section>
 
+      {/* ------------------------------------------------------------- UPDATES */}
+      <BlurRevealSection id="updates" className="section band-cream">
+        <div className="container stack-lg">
+          <div className="stack" style={{ maxWidth: "46ch" }}>
+            <h2>What&rsquo;s been happening</h2>
+            <p className="muted">
+              From a room of 19 founding members to forums anyone can join.
+            </p>
+          </div>
+          <ol className={styles.updates}>
+            {UPDATES.map((u) => (
+              <li key={u.title} className={styles.update}>
+                <span className={styles.updateDate}>{u.date}</span>
+                <h3>{u.title}</h3>
+                <p>{u.text}</p>
+                {u.link &&
+                  (u.link.href.startsWith("http") ? (
+                    <a href={u.link.href} target="_blank" rel="noreferrer" className={styles.updateLink}>
+                      {`${u.link.label} \u2192`}
+                    </a>
+                  ) : (
+                    <Link href={u.link.href} className={styles.updateLink}>
+                      {`${u.link.label} \u2192`}
+                    </Link>
+                  ))}
+              </li>
+            ))}
+          </ol>
+        </div>
+      </BlurRevealSection>
+
       {/* -------------------------------------------------------------- FOLLOW */}
       <BlurRevealSection id="follow" className="section band-ink">
         <div className="container stack-lg">
@@ -211,6 +249,21 @@ export default async function HomePage() {
               </p>
               <InterestForm />
             </div>
+          </div>
+
+          <div className={styles.socials}>
+            {SOCIALS.map((s) => (
+              <a
+                key={s.label}
+                href={s.href}
+                target="_blank"
+                rel="noreferrer"
+                className={styles.social}
+              >
+                {SOCIAL_ICONS[s.label]}
+                {s.label === "X" ? "X (Twitter)" : s.label}
+              </a>
+            ))}
           </div>
         </div>
       </BlurRevealSection>
