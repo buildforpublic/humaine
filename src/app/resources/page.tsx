@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import { getPublicResources } from "@/db/queries";
 import { ResourceExplorer } from "@/components/resources/ResourceExplorer";
 import styles from "./resources.module.css";
@@ -6,24 +7,15 @@ import styles from "./resources.module.css";
 // Render fresh so admin edits appear without a rebuild.
 export const dynamic = "force-dynamic";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
+  path: "/resources",
   title: "Resource Bank",
   description:
     "A curated, filterable library of the best reading, listening, and research on using AI with purpose, active thinking, human agency, and deeper humanness.",
-  alternates: { canonical: "/resources" },
-  openGraph: {
-    title: "The HumAIne Resource Bank",
-    description:
-      "Curated resources for using AI with purpose, active thinking, human agency, and deeper humanness.",
-    url: "/resources",
-  },
-  twitter: {
-    card: "summary",
-    title: "The HumAIne Resource Bank",
-    description:
-      "Curated resources for using AI with purpose, active thinking, human agency, and deeper humanness.",
-  },
-};
+  shareTitle: "The HumAIne Resource Bank",
+  shareDescription:
+    "Curated resources for using AI with purpose, active thinking, human agency, and deeper humanness.",
+});
 
 export default async function ResourcesPage() {
   const data = await getPublicResources();

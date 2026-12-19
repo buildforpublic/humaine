@@ -32,6 +32,8 @@ export type FoundingMember = {
    * fallback is shown, so the section renders cleanly either way.
    */
   slug: string;
+  /** Optional on-site profile page; the card's name links to it. */
+  profile?: string;
 };
 
 // Order: founders first (Aster, Yin Jue), then honoured dignitaries
@@ -114,6 +116,7 @@ export const FOUNDING_MEMBERS: FoundingMember[] = [
     oneLiner:
       "Published MIT research at 19, now Co-Founder and CTO of Cleve.ai and Founder of Build for Public; driving scalable, open-source AI for social good.",
     slug: "fathy-rashad",
+    profile: "/people/rashad",
   },
   {
     name: "Lizzie Tan",

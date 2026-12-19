@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import Link from "next/link";
 import { Suspense } from "react";
 import { SignForm } from "@/components/SignForm";
@@ -12,26 +13,15 @@ import styles from "./manifesto.module.css";
 // Always render fresh so the signature count, wall, and message board are current.
 export const dynamic = "force-dynamic";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
+  path: "/manifesto",
   title: "Manifesto for Human-Centred AI",
   description:
     "Read and sign the HumAIne Manifesto: twelve principles for using AI with purpose, active thinking, human agency, and deeper human connection.",
-  alternates: {
-    canonical: "/manifesto",
-  },
-  openGraph: {
-    title: "The HumAIne Manifesto",
-    description:
-      "Twelve principles for using AI with purpose, active thinking, human agency, and deeper human connection.",
-    url: "/manifesto",
-  },
-  twitter: {
-    card: "summary",
-    title: "The HumAIne Manifesto",
-    description:
-      "Twelve principles for using AI with purpose, active thinking, human agency, and deeper human connection.",
-  },
-};
+  shareTitle: "The HumAIne Manifesto",
+  shareDescription:
+    "Twelve principles for using AI with purpose, active thinking, human agency, and deeper human connection.",
+});
 
 export default async function ManifestoPage() {
   const count = await getSignatureCount();

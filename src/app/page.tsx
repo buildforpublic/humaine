@@ -9,6 +9,7 @@ import { VideoSection } from "@/components/VideoSection";
 import ParticlesBg from "@/components/ui/particles-bg";
 import { FaInstagram, FaLinkedin, FaXTwitter } from "react-icons/fa6";
 import { SOCIALS, UPDATES, VALUES } from "@/content";
+import { jsonLdString, ORG_ID, SITE_NAME, SITE_URL } from "@/lib/seo";
 import { getSignatureCount } from "@/db/queries";
 import styles from "./home.module.css";
 
@@ -21,11 +22,48 @@ const SOCIAL_ICONS: Record<string, React.ReactNode> = {
   X: <FaXTwitter aria-hidden="true" />,
 };
 
+/** WebSite + Organization markup for the movement (facts shown on this site only). */
+const JSON_LD = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": `${SITE_URL}/#website`,
+      name: SITE_NAME,
+      alternateName: "HumAIne",
+      url: SITE_URL,
+      inLanguage: "en",
+      publisher: { "@id": ORG_ID },
+      creator: { "@id": "https://www.buildforpublic.com/#organization" },
+    },
+    {
+      "@type": "Organization",
+      "@id": ORG_ID,
+      name: SITE_NAME,
+      alternateName: "HumAIne",
+      url: SITE_URL,
+      logo: `${SITE_URL}/humaine-logo.png`,
+      slogan: "Championing Human-AI Synergy",
+      description:
+        "A global movement and signable manifesto for people who believe embracing AI should deepen human agency, thinking, purpose, and connection.",
+      founder: { "@type": "Person", name: "Aster Wei Su Hwa" },
+      sameAs: SOCIALS.map((s) => s.href),
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://www.buildforpublic.com/#organization",
+      name: "Build for Public",
+      url: "https://www.buildforpublic.com",
+    },
+  ],
+};
+
 export default async function HomePage() {
   const count = await getSignatureCount();
 
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLdString(JSON_LD) }} />
       {/* ---------------------------------------------------------------- HERO */}
       <section className={styles.hero}>
         <ParticlesBg />

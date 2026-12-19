@@ -37,6 +37,7 @@ export function FoundingTeam() {
     domain: member.domain,
     oneLiner: member.oneLiner,
     slug: member.slug,
+    profile: member.profile,
     photo: photos.get(member.slug),
     accent: ACCENTS[i % ACCENTS.length],
   }));

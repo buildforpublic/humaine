@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import Image from "next/image";
+import Link from "next/link";
 import styles from "./FoundingTeam.module.css";
 
 export type TeamCard = {
@@ -9,6 +10,7 @@ export type TeamCard = {
   domain: string;
   oneLiner: string;
   slug: string;
+  profile?: string;
   photo?: string;
   accent: string;
 };
@@ -47,7 +49,15 @@ function Card({ member, index }: { member: TeamCard; index: number }) {
           )}
         </div>
         <div className={styles.meta}>
-          <h3 className={styles.name}>{member.name}</h3>
+          <h3 className={styles.name}>
+            {member.profile ? (
+              <Link href={member.profile} className={styles.nameLink}>
+                {member.name}
+              </Link>
+            ) : (
+              member.name
+            )}
+          </h3>
           <span className={styles.tag}>{member.domain}</span>
         </div>
       </div>

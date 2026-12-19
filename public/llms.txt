@@ -1,0 +1,19 @@
+# HumAIne Movement
+
+> A global movement and signable manifesto for people who believe embracing AI should deepen human agency, thinking, purpose, and connection.
+
+HumAIne champions Human-AI Synergy: using AI fully while staying deeply human. At its heart is the HumAIne Manifesto, four values (Purposeful Use over Passive Consumption, Active Thinking over Replacement of Thinking, Human Agency over Total Trust on Algorithms, Deepen Humanness over Efficiency-at-all-costs) and twelve principles that anyone can read and sign online. HumAIne was founded by Aster Wei Su Hwa and co-initiated by Chang Yin Jue; its 19 founding members from industry, academia and government signed the manifesto at a closed-door kickoff in Kuala Lumpur on 23 June 2026, and it opened for public signing on 3 July 2026. This website was built by Build for Public (https://www.buildforpublic.com), a volunteer community founded by Muhammad Fathy Rashad (https://www.mfrashad.com), who is also one of HumAIne's founding members.
+
+## Key pages
+
+- [Home](https://www.humaine-movement.com/): why HumAIne exists, the four values, the founding members, recent updates and ways to join
+- [The HumAIne Manifesto](https://www.humaine-movement.com/manifesto): the values and principles, the sign form, the signature wall and the message board
+- [Resource Bank](https://www.humaine-movement.com/resources): a curated, filterable library of reading, listening and research, organised under the four values
+- [Founding Members](https://www.humaine-movement.com/#founding-members): the 19 people who signed the manifesto first
+- [Build for Public](https://www.humaine-movement.com/build-for-public): the volunteer community that built this website
+
+## Contact
+
+- LinkedIn: https://www.linkedin.com/company/humaine-movement/
+- Instagram: https://www.instagram.com/humaine.movement/
+- X: https://x.com/humainemovement

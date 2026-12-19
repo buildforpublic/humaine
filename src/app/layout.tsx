@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Caveat, Nunito } from "next/font/google";
 import { Nav } from "@/components/Nav";
 import { Footer } from "@/components/Footer";
+import { OG_IMAGE, SITE_URL } from "@/lib/seo";
 import "./globals.css";
 
 const nunito = Nunito({
@@ -20,7 +21,7 @@ const caveat = Caveat({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://humaine-movement.com"),
+  metadataBase: new URL(SITE_URL),
   applicationName: "HumAIne Movement",
   title: {
     default: "HumAIne Movement | Championing Human-AI Synergy",
@@ -46,13 +47,15 @@ export const metadata: Metadata = {
     title: "HumAIne Movement | Championing Human-AI Synergy",
     description:
       "A global movement and signable manifesto for people who believe embracing AI should deepen human agency, thinking, purpose, and connection.",
-    url: "https://humaine-movement.com",
+    url: "/",
     siteName: "HumAIne Movement",
     locale: "en_US",
     type: "website",
+    images: [OG_IMAGE],
   },
   twitter: {
-    card: "summary",
+    card: "summary_large_image",
+    images: [OG_IMAGE.url],
     title: "HumAIne Movement | Championing Human-AI Synergy",
     description:
       "Read and sign the HumAIne Manifesto for using AI with purpose, active thinking, human agency, and deeper human connection.",

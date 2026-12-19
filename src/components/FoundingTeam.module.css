@@ -98,6 +98,18 @@
   line-height: 1.25;
   margin: 0 0 5px;
 }
+/* A member with an on-site profile page: the name links to it. */
+.nameLink {
+  text-decoration: underline;
+  text-decoration-color: var(--border-strong);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+  transition: color 0.16s var(--ease), text-decoration-color 0.16s var(--ease);
+}
+.nameLink:hover {
+  color: var(--primary);
+  text-decoration-color: currentColor;
+}
 .tag {
   display: block;
   font-size: 0.6875rem;
